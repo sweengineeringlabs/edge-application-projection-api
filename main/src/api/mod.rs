@@ -8,5 +8,6 @@ pub use projection::ProjectionEventDescribeRequest;
 pub use projection::ProjectionEventDescribeResponse;
 pub use projection::ProjectionReadModelRequest;
 pub use projection::ProjectionReadModelResponse;
+pub use projection::ProjectionSvc;
 pub use projection::TryDrainRequest;
 pub use projection::TryDrainResponse;

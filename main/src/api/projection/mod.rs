@@ -11,3 +11,4 @@ pub use errors::ProjectionError;
 pub use memory_projection::MemoryProjection;
 pub use traits::Projection;
 pub use traits::ProjectionEvent;
+pub use traits::ProjectionSvc;

@@ -24,3 +24,4 @@ pub use edge_application_event_api::DomainEvent;
 // move here unchanged (same symbol, same declaration site in api/).
 pub use api::Projection;
 pub use api::ProjectionEvent;
+pub use api::ProjectionSvc;
